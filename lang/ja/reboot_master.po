@@ -1,0 +1,1486 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: reboot_master v1.0.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "[{}] 操作: {}\n  變更細節: {}\n  執行狀態: {}\n----------------------------------------\n"
+msgstr "[{}] 操作: {}\n  詳細: {}\n  ステータス: {}\n----------------------------------------\n"
+
+msgid "尚無歷史操作紀錄。\n"
+msgstr "履歴はまだありません。\n"
+
+msgid "無法獲取 SeShutdownPrivilege 系統關機權限"
+msgstr "SeShutdownPrivilege システム権限を取得できません"
+
+msgid "關機失敗，錯誤碼: {}"
+msgstr "シャットダウンに失敗しました。エラーコード: {}"
+
+msgid "無法獲取 SeShutdownPrivilege 系統重啟權限"
+msgstr "SeShutdownPrivilege 再起動権限を取得できません"
+
+msgid "重啟失敗，錯誤碼: {}"
+msgstr "再起動に失敗しました。エラーコード: {}"
+
+msgid "無法獲取系統環境權限 (SeSystemEnvironmentPrivilege)，請確認是否以系統管理員身分執行"
+msgstr "SeSystemEnvironmentPrivilege を取得できません。管理者として実行してください"
+
+msgid "當前主機板或作業系統不支援直接從系統重啟至韌體/BIOS設定"
+msgstr "マザーボードまたはOSがファームウェア/BIOS設定への直接再起動に対応していません"
+
+msgid "寫入 UEFI 韌體變數失敗，可能受限於防毒軟體或權限異常。"
+msgstr "UEFI 変数の書き込みに失敗しました。ウイルス対策ソフトまたは権限を確認してください。"
+
+msgid "重啟至 UEFI BIOS"
+msgstr "UEFI BIOS へ再起動"
+
+msgid "寫入 UEFI 變數: OsIndications (GUID: {8BE4DF61-93CA-11D2-AA0D-00E098032B8C})，Bit 0 設為 1 (BootToFwUI)"
+msgstr "UEFI 変数を書き込みました: OsIndications (GUID: {8BE4DF61-93CA-11D2-AA0D-00E098032B8C})、Bit 0 を 1 に設定 (BootToFwUI)"
+
+msgid "準備重啟"
+msgstr "再起動の準備中"
+
+msgid "已成功透過 API 寫入 UEFI 變數，系統正在重新啟動至 UEFI BIOS..."
+msgstr "UEFI 変数が正常に書き込まれました。UEFI BIOS に再起動しています..."
+
+msgid "執行 bcdedit 失敗: {}"
+msgstr "bcdedit の実行に失敗しました: {}"
+
+msgid "執行 `bcdedit {}` 失敗: {}"
+msgstr "`bcdedit {}` の実行に失敗しました: {}"
+
+msgid "找不到實體系統的 SOFTWARE 登錄檔"
+msgstr "物理システムの SOFTWARE レジストリ ハイブが見つかりません"
+
+msgid "無法從 bcdedit 輸出中找到新的 GUID 起點"
+msgstr "bcdedit 出力から新しい GUID の開始位置が見つかりません"
+
+msgid "無法從 bcdedit 輸出中找到新的 GUID 終點"
+msgstr "bcdedit 出力から新しい GUID の終了位置が見つかりません"
+
+msgid "無法獲取當前執行檔路徑: {}"
+msgstr "現在の実行可能ファイルのパスを取得できません: {}"
+
+msgid "一次性安全模式"
+msgstr "ワンタイム セーフ モード"
+
+msgid "模式: {}\n  臨時 GUID: {}"
+msgstr "モード: {}\n  一時 GUID: {}"
+
+msgid "已成功設定一次性安全模式，系統正在重新啟動..."
+msgstr "ワンタイム セーフ モードが設定されました。再起動しています..."
+
+msgid "重啟至進階開機選單"
+msgstr "詳細ブート オプションへ再起動"
+
+msgid "建立臨時副本 GUID: {}"
+msgstr "作成された一時エントリ GUID: {}"
+
+msgid "已成功設定一次性進階開機選單，系統正在重新啟動..."
+msgstr "ワンタイム詳細ブート オプションが設定されました。再起動しています..."
+
+msgid "重啟進入 UEFI BIOS"
+msgstr "UEFI BIOS ファームウェアへ再起動"
+
+msgid "此操作將立即重新啟動電腦並自動進入 UEFI BIOS 設定畫面。"
+msgstr "PC をすぐに再起動し、自動的に UEFI BIOS 設定画面に入ります。"
+
+msgid "一次性安全模式 (Minimal)"
+msgstr "ワンタイム セーフ モード (最小)"
+
+msgid "下一次開機將進入安全模式。第二次重新開機時，系統將自動恢復進入正常模式。"
+msgstr "次回のみセーフ モードで起動します。次の再起動時に自動的に通常モードへ戻ります。"
+
+msgid "一次性安全模式 (含網路)"
+msgstr "ワンタイム セーフ モード (ネットワーク有効)"
+
+msgid "下一次開機將進入含網路連線的安全模式。第二次重新開機時，系統將自動恢復進入正常模式。"
+msgstr "次回のみネットワーク対応セーフ モードで起動します。次の再起動時に通常モードへ戻ります。"
+
+msgid "重啟進入進階開機選單"
+msgstr "詳細ブート オプションへ再起動"
+
+msgid "此操作將重新啟動電腦並直接開啟 Windows 進階開機與疑難排解選單。"
+msgstr "コンピューターを再起動し、Windows の詳細ブート・トラブルシューティング画面を開きます。"
+
+msgid "直接強制重啟電腦"
+msgstr "強制的に再起動"
+
+msgid "此操作將透過 Win32 原生 API 立即重啟您的電腦。"
+msgstr "ネイティブ Win32 API を使用してコンピューターを直ちに再起動します。"
+
+msgid "直接安全關機"
+msgstr "安全にシャットダウン"
+
+msgid "此操作將透過 Win32 原生 API 立即關閉電腦電源。"
+msgstr "ネイティブ Win32 API を使用してコンピューターの電源を直ちにオフにします。"
+
+msgid "開啟測試模式 (Test Mode)"
+msgstr "テスト モードを有効化"
+
+msgid "開啟後系統將接受測試簽章驅動程式。桌面右下角會出現「測試模式」浮水印。\n\n• 需先在 BIOS 關閉 Secure Boot 才能生效\n• 大多數遊戲反作弊（EAC、BattlEye）會拒絕在此模式下運行遊戲\n• 執行後需重新開機才會生效。關閉則執行「關閉測試模式」"
+msgstr "テスト署名されたドライバーが許可されます。デスクトップ右下に「テスト モード」の透かしが表示されます。\n\n• 事前に BIOS で Secure Boot を無効にする必要があります\n• 多くのアンチチート（EAC、BattlEye 等）はこのモードでゲーム起動を拒否します\n• 反映には再起動が必要です。戻すには「テスト モードを無効化」を実行してください"
+
+msgid "關閉測試模式"
+msgstr "テスト モードを無効化"
+
+msgid "關閉測試模式後，系統將恢復標準驅動簽章驗證。需重新開機才會生效。"
+msgstr "テスト モードを無効にすると、標準のドライバー署名検証が復元されます。再起動が必要です。"
+
+msgid "停用驅動程式強制簽章"
+msgstr "ドライバー署名の強制を無効化"
+
+msgid "此操作將徹底關閉 Windows 的驅動程式數位簽章驗證 (nointegritychecks)。\n\n• 允許安裝完全沒有數位簽章的驅動程式\n• 系統安全性將大幅降低\n• 需先在 BIOS 關閉 Secure Boot 才能生效\n• 執行後需重新開機才會生效。"
+msgstr "Windows のドライバー署名検証を完全に無効化します (nointegritychecks)。\n\n• 署名のないドライバーのインストールが可能になります\n• システムの安全性が大幅に低下します\n• 事前に BIOS で Secure Boot を無効にする必要があります\n• 反映には再起動が必要です。"
+
+msgid "恢復強制簽章驗證"
+msgstr "ドライバー署名の強制を復元"
+
+msgid "將恢復 Windows 預設的驅動程式數位簽章驗證機制。需重新開機才會生效。"
+msgstr "Windows 既定のドライバー署名検証メカニズムを復元します。再起動が必要です。"
+
+msgid "恢復系統安全防護"
+msgstr "システム セキュリティを復元"
+
+msgid "將恢復 Windows 預設的數位簽章驗證與核心安全機制。\n\n需要重新開機才會完全生效。確定要執行嗎？"
+msgstr "Windows 既定のデジタル署名検証とカーネル セキュリティを復元します。\n\n完全に有効にするには再起動が必要です。実行しますか？"
+
+msgid "警告：這將徹底停用驅動程式強制簽章 (nointegritychecks) 並關閉記憶體完整性，大幅降低系統安全性。\n\n需要重新開機才會完全生效。確定要執行嗎？"
+msgstr "警告: ドライバー署名の強制 (nointegritychecks) を無効化し、メモリの整合性をオフにします。セキュリティが大幅に低下します。\n\n反映には再起動が必要です。実行しますか？"
+
+msgid "警告：這將開啟測試模式以允許載入未經簽章的驅動程式，大幅降低系統安全性。\n\n需要重新開機才會完全生效。確定要執行嗎？"
+msgstr "警告: 未署名ドライバーの読み込みを許可するテスト モードを有効にします。セキュリティが大幅に低下します。\n\n反映には再起動が必要です。実行しますか？"
+
+msgid "解除驅動與核心安全限制"
+msgstr "ドライバーとカーネルの保護を解除"
+
+msgid "\n[執行] 正在請求重啟至 UEFI BIOS...\n"
+msgstr "\n[実行] UEFI BIOS への再起動を要求中...\n"
+
+msgid "[成功] {}\n"
+msgstr "[成功] {}\n"
+
+msgid "[提示/錯誤] {}\n"
+msgstr "[通知/エラー] {}\n"
+
+msgid "\n[執行] 正在設定一次性安全模式 (Minimal)...\n"
+msgstr "\n[実行] ワンタイム セーフ モード (最小) を設定中...\n"
+
+msgid "[錯誤] {}\n"
+msgstr "[エラー] {}\n"
+
+msgid "\n[執行] 正在設定一次性安全模式 (Network)...\n"
+msgstr "\n[実行] ワンタイム セーフ モード (ネットワーク有効) を設定中...\n"
+
+msgid "\n[執行] 正在請求重啟進入進階選單...\n"
+msgstr "\n[実行] 詳細ブート オプションへの再起動を要求中...\n"
+
+msgid "\n[執行] 正在偵測隨身碟並設定重啟進入 PE...\n"
+msgstr "\n[実行] USB ドライブを検出し、PE 起動を設定中...\n"
+
+msgid "\n[執行] 正在透過 Win32 ExitWindowsEx 原生 API 重啟電腦...\n"
+msgstr "\n[実行] ネイティブ Win32 ExitWindowsEx API 経由で再起動中...\n"
+
+msgid "[成功] 已發送 Win32 原生重啟信號，系統正在重啟...\n"
+msgstr "[成功] ネイティブ Win32 再起動シグナルを送信しました。再起動中...\n"
+
+msgid "[API失敗] {}"
+msgstr "[API 失敗] {}"
+
+msgid "\n[執行] 正在透過 Win32 ExitWindowsEx 原生 API 關閉電腦...\n"
+msgstr "\n[実行] ネイティブ Win32 ExitWindowsEx API 経由でシャットダウン中...\n"
+
+msgid "[成功] 已發送 Win32 原生關機信號，系統正在關機...\n"
+msgstr "[成功] ネイティブ Win32 シャットダウン信号を送信しました。電源を切っています...\n"
+
+msgid "\n[執行] 正在開啟測試模式...\n"
+msgstr "\n[実行] テスト モードを有効化中...\n"
+
+msgid "[成功] 測試模式已開啟，請重新開機以生效。桌面右下角將顯示「測試模式」浮水印。\n"
+msgstr "[成功] テスト モードが有効になりました。再起動してください。デスクトップに透かしが表示されます。\n"
+
+msgid "[錯誤] {}\n提示：請先到 BIOS 關閉 Secure Boot 後再嘗試。\n"
+msgstr "[エラー] {}\nヒント: BIOS で Secure Boot を無効にしてから再試行してください。\n"
+
+msgid "\n[執行] 正在關閉測試模式...\n"
+msgstr "\n[実行] テスト モードを無効化中...\n"
+
+msgid "[成功] 測試模式已關閉，請重新開機以生效。\n"
+msgstr "[成功] テスト モードを無効にしました。再起動してください。\n"
+
+msgid "\n[執行] 正在停用強制簽章 (nointegritychecks)...\n"
+msgstr "\n[実行] 署名の強制を無効化中 (nointegritychecks)...\n"
+
+msgid "[成功] 強制簽章驗證已停用，請重新開機以生效。\n"
+msgstr "[成功] ドライバー署名の強制を無効にしました。再起動してください。\n"
+
+msgid "[錯誤] {}\n提示：請確認是否具備系統管理員權限，或先到 BIOS 關閉 Secure Boot。\n"
+msgstr "[エラー] {}\nヒント: 管理者権限を確認するか、BIOS で Secure Boot を無効にしてください。\n"
+
+msgid "\n[執行] 正在恢復強制簽章 (nointegritychecks)...\n"
+msgstr "\n[実行] 署名の強制を復元中 (nointegritychecks)...\n"
+
+msgid "[成功] 強制簽章驗證已恢復正常，請重新開機以生效。\n"
+msgstr "[成功] ドライバー署名の強制が復元されました。再起動してください。\n"
+
+msgid "\n[執行] 正在恢復系統安全防護...\n"
+msgstr "\n[実行] システム セキュリティを復元中...\n"
+
+msgid "  [錯誤] 關閉 nointegritychecks 失敗: {}\n"
+msgstr "  [エラー] nointegritychecks の無効化に失敗しました: {}\n"
+
+msgid "  - 驅動強制簽章已恢復\n"
+msgstr "  - ドライバー署名の強制が復元されました\n"
+
+msgid "  [錯誤] 關閉 testsigning 失敗: {}\n"
+msgstr "  [エラー] testsigning の無効化に失敗しました: {}\n"
+
+msgid "  [錯誤] 寫入登錄檔失敗 (錯誤碼 {}): 無法開啟記憶體完整性\n"
+msgstr "  [エラー] レジストリ書き込み失敗 (コード {}): メモリの整合性を有効化できませんでした\n"
+
+msgid "  - 記憶體完整性已開啟\n"
+msgstr "  - メモリの整合性が有効化されました\n"
+
+msgid "  - 測試模式已關閉\n"
+msgstr "  - テスト モードが無効化されました\n"
+
+msgid "  - 系統安全防護已恢復\n"
+msgstr "  - システム セキュリティが復元されました\n"
+
+msgid "  [錯誤] 寫入登錄檔失敗 (錯誤碼 {})\n"
+msgstr "  [エラー] レジストリ書き込み失敗 (エラーコード {})\n"
+
+msgid "[警告] 過程中有錯誤發生，請檢查上方日誌。\n"
+msgstr "[警告] エラーが発生しました。上のログを確認してください。\n"
+
+msgid "[成功] 安全防護已恢復，請重新開機以生效。\n"
+msgstr "[成功] セキュリティ保護が復元されました。再起動してください。\n"
+
+msgid "\n[執行] 正在解除驅動與核心安全限制...\n"
+msgstr "\n[実行] ドライバーとカーネルの保護を解除中...\n"
+
+msgid "  [錯誤] 開啟 nointegritychecks 失敗: {}\n"
+msgstr "  [エラー] nointegritychecks の有効化に失敗しました: {}\n"
+
+msgid "  - 驅動強制簽章已停用\n"
+msgstr "  - ドライバー署名の強制が無効化されました\n"
+
+msgid "  [錯誤] 寫入登錄檔失敗 (錯誤碼 {}): 無法關閉記憶體完整性\n"
+msgstr "  [エラー] レジストリ書き込み失敗 (コード {}): メモリの整合性をオフにできませんでした\n"
+
+msgid "  - 記憶體完整性已關閉\n"
+msgstr "  - メモリの整合性が無効化されました\n"
+
+msgid "  [錯誤] 開啟 testsigning 失敗: {}\n"
+msgstr "  [エラー] testsigning の有効化に失敗しました: {}\n"
+
+msgid "  - 測試模式已開啟\n"
+msgstr "  - テスト モードが有効化されました\n"
+
+msgid "  - 驅動封鎖規則已關閉\n"
+msgstr "  - ドライバーのブロックリストが無効化されました\n"
+
+msgid "[成功] 指定的安全限制已解除，請重新開機以生效。\n"
+msgstr "[成功] セキュリティ制限を解除しました。再起動してください。\n"
+
+msgid "新增了隨身碟/磁碟: {} {}"
+msgstr "USB ドライブ/ディスクが接続されました: {} {}"
+
+msgid "移除了隨身碟/磁碟: {} {}"
+msgstr "USB ドライブ/ディスクが切断されました: {} {}"
+
+msgid "未偵測到包含 PE 環境的隨身碟"
+msgstr "PE 環境を含む USB ドライブが見つかりません"
+
+msgid "未插入任何隨身碟"
+msgstr "USB ドライブが接続されていません"
+
+msgid "USB啟動"
+msgstr "USB 起動"
+
+msgid "\n[狀態變更] {}\n"
+msgstr "\n[ステータス変更] {}\n"
+
+msgid "使用者將目標隨身碟切換為: {} {}"
+msgstr "対象の USB ドライブを変更しました: {} {}"
+
+msgid "無法讀取掃描結果"
+msgstr "スキャン結果を読み取れません"
+
+msgid "無法讀取選擇結果"
+msgstr "選択項目を読み取れません"
+
+msgid "未找到指定的 PE 隨身碟，請重新掃描。"
+msgstr "指定された PE USB ドライブが見つかりません。再スキャンしてください。"
+
+msgid "ramdisksdidevice 失敗: {}"
+msgstr "ramdisksdidevice 失敗: {}"
+
+msgid "ramdisksdipath 失敗: {}"
+msgstr "ramdisksdipath 失敗: {}"
+
+msgid "執行 bcdedit /create 失敗: {}"
+msgstr "bcdedit /create 失敗: {}"
+
+msgid "set device 失敗: {}"
+msgstr "set device 失敗: {}"
+
+msgid "set osdevice 失敗: {}"
+msgstr "set osdevice 失敗: {}"
+
+msgid "set path 失敗: {}"
+msgstr "set path 失敗: {}"
+
+msgid "set systemroot 失敗: {}"
+msgstr "set systemroot 失敗: {}"
+
+msgid "set winpe 失敗: {}"
+msgstr "set winpe 失敗: {}"
+
+msgid "set detecthal 失敗: {}"
+msgstr "set detecthal 失敗: {}"
+
+msgid "bootsequence 失敗: {}"
+msgstr "bootsequence 失敗: {}"
+
+msgid "無法在系統中找到此本地模式 PE 的引導選單。請確認您已正確安裝本地模式 PE。"
+msgstr "ローカル モード PE のブート エントリが見つかりません。正しくインストールされているか確認してください。"
+
+msgid "set device locate 失敗: {}"
+msgstr "set device locate 失敗: {}"
+
+msgid "成功偵測到隨身碟並建立啟動項，系統正在重新啟動..."
+msgstr "USB ドライブが検出され、ブート エントリが作成されました。再起動しています..."
+
+msgid "成功建立 PE 啟動項，但發送重啟訊號失敗，請手動重新啟動電腦。"
+msgstr "PE ブート エントリを作成しましたが、再起動信号の送信に失敗しました。手動で再起動してください。"
+
+msgid "恢復驅動與核心安全防護"
+msgstr "ドライバーとカーネルの保護を復元"
+
+msgid "包含測試模式、強制簽章與記憶體完整性。\n勾選下方項目並點擊按鈕，設定將於下次重開機後生效。"
+msgstr "テスト モード、署名の強制、メモリの整合性を含みます。\n項目を選択して適用してください。次回の再起動時に反映されます。"
+
+msgid "停用驅動封鎖規則"
+msgstr "ドライバーのブロックリストを無効化"
+
+msgid "關閉記憶體完整性"
+msgstr "メモリの整合性をオフにする"
+
+msgid "恢復預設安全"
+msgstr "既定のセキュリティを復元"
+
+msgid "套用變更"
+msgstr "変更を適用"
+
+msgid "重啟大師 (Reboot Master)"
+msgstr "Reboot Master"
+
+msgid "系統就緒。請選擇操作項目。"
+msgstr "準備完了。操作を選択してください。"
+
+msgid "掃描 USB 裝置中..."
+msgstr "USB デバイスをスキャン中..."
+
+msgid "確定要執行此操作？"
+msgstr "この操作を実行してもよろしいですか？"
+
+msgid "即將執行選定的重啟或關機操作。"
+msgstr "選択した再起動またはシャットダウン操作が実行されます。"
+
+msgid "重啟管理"
+msgstr "再起動管理"
+
+msgid "說明"
+msgstr "ヘルプ"
+
+msgid "聲明"
+msgstr "免責事項"
+
+msgid "外觀：跟隨系統 (點擊切換反色)"
+msgstr "テーマ: システム準拠 (クリックで反転)"
+
+msgid "外觀：淺色 (點擊切換深色)"
+msgstr "テーマ: ライト (クリックでダーク)"
+
+msgid "外觀：深色 (點擊跟隨系統)"
+msgstr "テーマ: ダーク (クリックでシステム準拠)"
+
+msgid "設定"
+msgstr "設定"
+
+msgid "開機控制"
+msgstr "ブート制御"
+
+msgid "電源與開機導向控制"
+msgstr "電源とブート制御"
+
+msgid "點擊卡片即可執行操作。安全模式採用無痕自動清除技術。"
+msgstr "カードをクリックして実行。セーフ モードは自動クリーンアップされます。"
+
+msgid "WinPE 環境"
+msgstr "WinPE 環境"
+
+msgid "標準 Windows"
+msgstr "標準の Windows"
+
+msgid "操作日誌"
+msgstr "操作ログ"
+
+msgid "UEFI BIOS"
+msgstr "UEFI BIOS"
+
+msgid "重啟並自動進入主機板底層韌體設定畫面"
+msgstr "再起動してマザーボードのファームウェア設定画面を開きます。"
+
+msgid "安全模式 (一般)"
+msgstr "セーフ モード (最小)"
+
+msgid "無網路基礎排錯模式，第二次重啟自動復原"
+msgstr "ネットワークなしの診断モード。2回目の起動で自動復帰します。"
+
+msgid "重新啟動系統"
+msgstr "システムを再起動"
+
+msgid "呼叫原生 API 強制重新啟動電腦"
+msgstr "ネイティブ API を呼び出してコンピューターを強制再起動します。"
+
+msgid "進階開機選單"
+msgstr "詳細ブート メニュー"
+
+msgid "進入 Windows 修復環境 (WinRE) 與啟動設定"
+msgstr "Windows 回復環境 (WinRE) とスタートアップ設定に入ります。"
+
+msgid "自動偵測USB裝置並使用USB裝置啟動"
+msgstr "USB デバイスを自動検出し、USB から起動します。"
+
+msgid "安全模式 (含網路)"
+msgstr "セーフ モード (ネットワーク有効)"
+
+msgid "支援連線之排錯模式，第二次重啟自動復原"
+msgstr "ネットワーク対応の診断モード。2回目の起動で自動復帰します。"
+
+msgid "安全關機"
+msgstr "シャットダウン"
+
+msgid "呼叫原生 API 安全關閉電腦電源"
+msgstr "ネイティブ API を呼び出して安全に PC の電源を切ります。"
+
+msgid "停用驅動強制簽章"
+msgstr "ドライバー署名の強制を無効化"
+
+msgid "啟用驅動測試模式"
+msgstr "ドライバー テスト モードを有効化"
+
+msgid "32 位元系統無強制核心簽章限制，無需解鎖。"
+msgstr "32 ビット システムにはカーネル署名の強制がないため、解除は不要です。"
+
+msgid "恢復預設數位簽章驗證與防護。點擊卡片套用並重啟。"
+msgstr "既定のデジタル署名検証を復元します。クリックして適用し、再起動します。"
+
+msgid "關閉數位簽章驗證與記憶體完整性。點擊卡片套用。"
+msgstr "デジタル署名検証とメモリの整合性を無効化します。クリックして適用します。"
+
+msgid "允許載入無簽章驅動。點擊右側展開選項。"
+msgstr "未署名ドライバーの読み込みを許可。右側をクリックして展開します。"
+
+msgid "去除測試模式浮水印"
+msgstr "テスト モードの透かしを削除"
+
+msgid "操作日誌歷史"
+msgstr "操作ログ履歴"
+
+msgid "檢視所有執行過的指令與系統回報紀錄。"
+msgstr "実行されたすべてのコマンドとシステムの応答ログを表示します。"
+
+msgid "複製日誌"
+msgstr "ログをコピー"
+
+msgid "回上一頁"
+msgstr "戻る"
+
+msgid "操作說明"
+msgstr "操作説明"
+
+msgid "了解重啟大師的操作細節與底層架構設計。"
+msgstr "Reboot Master の詳細な動作と基礎設計について説明します。"
+
+msgid "軟體功能與優先級設計"
+msgstr "機能と実行優先順位の設計"
+
+msgid "本軟體依循「原生 Win32 API 優先 > DLL 導出函式 > 系統管理指令」之架構設計。直接關機與重啟採用 ExitWindowsEx API；安全模式則透過 BCD 一次性導引機制（/bootsequence），確保重啟一次進入安全模式後，下次重開機即自動回歸標準正常模式。"
+msgstr "「ネイティブ Win32 API 優先 > DLL エクスポート関数 > システム コマンド」の設計思想を採用。シャットダウンと再起動には ExitWindowsEx API を使用し、セーフ モードは BCD ワンタイム起動機能（/bootsequence）により、1度起動した後は自動的に通常モードへ復帰します。"
+
+msgid "得翼科技 (DEI 3C)"
+msgstr "DEI Tech (DEI 3C)"
+
+msgid "效能無界限，讓您的數位生活隨心所欲"
+msgstr "限界なきパフォーマンスで、デジタルライフを思いのままに。"
+
+msgid "電腦組裝"
+msgstr "自作PC・組立"
+
+msgid "筆電升級"
+msgstr "ノートPCアップグレード"
+
+msgid "網路規劃"
+msgstr "ネットワーク設計"
+
+msgid "資安防護"
+msgstr "セキュリティ対策"
+
+msgid "官方頻道與社群"
+msgstr "公式チャンネル＆コミュニティ"
+
+msgid "前往官方部落格"
+msgstr "公式ブログを見る"
+
+msgid "重啟大師 (Reboot Master) "
+msgstr "Reboot Master "
+
+msgid "使用者條款與免責聲明"
+msgstr "利用規約と免責事項"
+
+msgid "請在使用本軟體前詳細閱讀以下條款與資料安全提醒。"
+msgstr "本ソフトウェアをご利用になる前に、以下の規約とデータ保護に関する注意事項をお読みください。"
+
+msgid "資料安全提醒與免責聲明"
+msgstr "データ保護に関する注意と免責事項"
+
+msgid "歡迎使用「重啟大師 (Reboot Master)」\n\n1. 觸發重新開機或關機前，系統將立即終止所有未儲存之應用程式執行。請使用者於執行前確保所有工作檔案皆已儲存完畢。\n\n2. 本軟體依「現況」免費提供，開發團隊不承擔因硬體相容性（如主機板不支援 UEFI 韌體重啟）或資料未儲存造成之任何直接或間接損失。"
+msgstr "「Reboot Master」へようこそ\n\n1. 再起動またはシャットダウンを実行すると、未保存のアプリケーションは直ちに終了されます。実行前に作業内容を必ず保存してください。\n\n2. 本ソフトウェアは「現状有姿」で無償提供され、開発チームはハードウェアの非互換性（UEFI再起動非対応等）やデータ未保存によるいかなる損害についても責任を負いません。"
+
+msgid "調整語言、外觀與軟體更新。"
+msgstr "言語、外観、アップデートを設定します。"
+
+msgid "語言"
+msgstr "言語"
+
+msgid "選擇介面顯示語言。"
+msgstr "インターフェースの表示言語を選択します。"
+
+msgid "繁體中文"
+msgstr "繁体字中国語"
+
+msgid "简体中文"
+msgstr "簡体字中国語"
+
+msgid "外觀"
+msgstr "外観"
+
+msgid "選擇淺色、深色，或跟隨系統設定。"
+msgstr "ライト、ダーク、またはシステム設定に従うを選択します。"
+
+msgid "淺色"
+msgstr "ライト"
+
+msgid "淺色 (跟隨系統)"
+msgstr "ライト (システム準拠)"
+
+msgid "深色 (跟隨系統)"
+msgstr "ダーク (システム準拠)"
+
+msgid "深色"
+msgstr "ダーク"
+
+msgid "軟體更新"
+msgstr "ソフトウェアの更新"
+
+msgid "啟動時會自動檢查 GitHub 上的最新版本。"
+msgstr "起動時に GitHub で最新バージョンを自動的に確認します。"
+
+msgid "目前版本："
+msgstr "現在のバージョン: "
+
+msgid "正在檢查更新..."
+msgstr "更新を確認中..."
+
+msgid "發現新版本："
+msgstr "新しいバージョンが利用可能: "
+
+msgid "目前已是最新版本。"
+msgstr "最新バージョンです。"
+
+msgid "無法連線至 GitHub，請檢查網路連線。"
+msgstr "GitHub に接続できません。ネットワーク接続を確認してください。"
+
+msgid "正在下載更新，完成後將自動重新啟動..."
+msgstr "アップデートをダウンロード中。完了後に自動的に再起動します..."
+
+msgid "尚未檢查更新。"
+msgstr "更新はまだ確認されていません。"
+
+msgid "檢查更新"
+msgstr "更新を確認"
+
+msgid "立即更新"
+msgstr "今すぐ更新"
+
+msgid "再次確認您的操作"
+msgstr "操作の確認"
+
+msgid "\n\n請確認您的所有工作與文件皆已儲存。確定要立即執行嗎？"
+msgstr "\n\nすべての作業とファイルが保存されていることを確認してください。今すぐ実行しますか？"
+
+msgid "取消"
+msgstr "キャンセル"
+
+msgid "確定執行"
+msgstr "実行"
+
+msgid "所有安全模式均採用無痕自動清除技術，重啟後將自動還原。"
+msgstr "すべてのセーフ モードは自動クリーンアップを採用し、再起動後に通常へ戻ります。"
+
+msgid "恢復預設數位簽章驗證與防護。"
+msgstr "既定のデジタル署名検証と保護を復元します。"
+
+msgid "關閉數位簽章驗證與記憶體完整性"
+msgstr "デジタル署名検証とメモリの整合性を無効化します"
+
+msgid "允許載入無簽章之驅動程式。"
+msgstr "未署名のドライバーのロードを許可します。"
+
+msgid "選擇語言"
+msgstr "言語を選択"
+
+msgid "此功能僅支援 Windows 8 及以上版本。您的系統過舊，請在開機時手動按鍵進入 BIOS。"
+msgstr "この機能は Windows 8 以降でのみサポートされます。起動時に専用キーを押して BIOS に入ってください。"
+
+msgid "此系統為傳統 BIOS (Legacy)，無法透過軟體重啟進入 BIOS 設定。請在開機時手動按鍵進入。"
+msgstr "レガシー BIOS 環境のため、ソフトウェアからの再起動は非対応です。起動時にキーを押して入ってください。"
+
+msgid "  [範本解析] 處於 WinPE 環境，採用實體系統預設項 {default}\n"
+msgstr "  [Template] In WinPE environment, using physical OS default entry {default}\n"
+
+msgid "  [範本解析] 正在探測當前引導項 {current}...\n"
+msgstr "  [Template] Probing current boot entry {current}...\n"
+
+msgid "  [範本解析] 當前會話引導項 {current} 有效，採用為母體範本\n"
+msgstr "  [Template] Current boot entry {current} is valid, using as base template\n"
+
+msgid "  [範本解析] 偵測到 {current} 已於前次重啟後被清理刪除 (無效識別元)\n"
+msgstr "  [Template] Detected {current} was cleaned up after previous reboot (invalid identifier)\n"
+
+msgid "  [範本解析] 正在驗證系統永久開機項 {default}...\n"
+msgstr "  [Template] Validating permanent system boot entry {default}...\n"
+
+msgid "  [範本解析] 成功選定系統永久開機項 {default} 作為母體範本 (確保一次成功)\n"
+msgstr "  [Template] Successfully selected permanent entry {default} as base template (ensures first-try success)\n"
+
+msgid "  [範本解析] 正在掃描 BCD osloader 列表以尋找有效開機項...\n"
+msgstr "  [Template] Scanning BCD osloader list for valid boot entries...\n"
+
+msgid "  [範本解析] 從 osloader 列表成功定位實體系統項: {}\n"
+msgstr "  [Template] Successfully located physical OS entry from osloader: {}\n"
+
+msgid "  [範本解析] 未能列舉額外開機項，預設採用 {default}\n"
+msgstr "  [Template] Could not enumerate additional entries, defaulting to {default}\n"
+
+msgid "  [建立副本] 正在自範本 {} 複製建立臨時安全模式項...\n"
+msgstr "  [Create Clone] Copying template {} to create temporary Safe Mode entry...\n"
+
+msgid "  [建立副本] 成功建立副本！\n"
+msgstr "  [Create Clone] Clone created successfully!\n"
+
+msgid "  [降級備援] 複製範本 {} 失敗: {}，啟動備援嘗試 {{default}}...\n"
+msgstr "  [Fallback] Copying template {} failed: {}, attempting fallback with {{default}}...\n"
+
+msgid "  [降級備援] 備援方案複製 {default} 成功！\n"
+msgstr "  [Fallback] Fallback clone of {default} succeeded!\n"
+
+msgid "  [降級備援] 備援方案亦失敗: {}\n"
+msgstr "  [Fallback] Fallback clone also failed: {}\n"
+
+msgid "建立臨時安全模式引導項失敗"
+msgstr "Failed to create temporary Safe Mode boot entry"
+
+msgid "  [建立副本] 失敗: {}\n"
+msgstr "  [Create Clone] Failed: {}\n"
+
+msgid "  [臨時標識] 取得臨時 GUID: {}\n"
+msgstr "  [Temp GUID] Acquired temporary GUID: {}\n"
+
+msgid "  [選單隱藏] 從開機選單中隱藏此臨時副本 (/displayorder ... /remove)...\n"
+msgstr "  [Hide Menu] Hiding temporary clone from boot menu (/displayorder ... /remove)...\n"
+
+msgid "  [模式配置] 設定 safeboot 參數為 {}...\n"
+msgstr "  [Config] Setting safeboot parameter to {}...\n"
+
+msgid "  [一次性引導] 設定單次啟動序列 (/bootsequence)，重啟後 BootMgr 自動復原...\n"
+msgstr "  [One-time Boot] Setting single-shot sequence (/bootsequence), BootMgr reverts after restart...\n"
+
+msgid "  [開機自毀] 註冊 RunOnce 自毀清理任務 (重啟登入後徹底刪除臨時項目)...\n"
+msgstr "  [Self-destruct] Registering RunOnce cleanup task (permanently deletes temporary entry after login)...\n"
+
+msgid "母體範本: {}\n  模式: {}\n  臨時 GUID: {}"
+msgstr "Base Template: {}\n  Mode: {}\n  Temp GUID: {}"
+
+msgid "  [建立副本] 正在自範本 {} 複製建立臨時進階選單項...\n"
+msgstr "  [Create Clone] Copying template {} to create temporary Advanced Boot Options entry...\n"
+
+msgid "建立臨時進階選單引導項失敗"
+msgstr "Failed to create temporary Advanced Boot Options boot entry"
+
+msgid "  [進階選項] 啟用 advancedoptions=true (Win7 顯示 F8 選單，Win10/11 顯示開機設定)...\n"
+msgstr "  [Advanced Options] Enabling advancedoptions=true (F8 menu on Win7, Startup Settings on Win10/11)...\n"
+
+msgid "母體範本: {}\n  臨時 GUID: {}"
+msgstr "Base Template: {}\n  Temp GUID: {}"
+
+msgid "此功能僅支援 Windows 8 及以上之 UEFI 系統"
+msgstr "This feature only supports UEFI systems on Windows 8 and above"
+
+msgid "主機板或系統未支援韌體引導 (Legacy BIOS)"
+msgstr "Motherboard or system does not support firmware boot (Legacy BIOS)"
+
+msgid "關閉自動修復"
+msgstr "自動修復を無効化"
+
+msgid "略過開機失敗狀態"
+msgstr "起動失敗ステータスを無視"
+
+msgid "  [防護配置] 設定關閉自動修復 (recoveryenabled No)...\n"
+msgstr "  [保護設定] 自動修復の無効化を設定中 (recoveryenabled No)...\n"
+
+msgid "  [防護配置] 成功關閉自動修復！\n"
+msgstr "  [保護設定] 自動修復の無効化に成功しました！\n"
+
+msgid "  [防護配置] 關閉自動修復失敗: {}\n"
+msgstr "  [保護設定] 自動修復の無効化に失敗しました: {}\n"
+
+msgid "  [防護配置] 設定略過開機失敗檢查 (bootstatuspolicy ignoreallfailures)...\n"
+msgstr "  [保護設定] 起動失敗チェックの無視を設定中 (bootstatuspolicy ignoreallfailures)...\n"
+
+msgid "  [防護配置] 成功設定略過開機失敗檢查！\n"
+msgstr "  [保護設定] 起動失敗チェックの無視を正常に設定しました！\n"
+
+msgid "  [防護配置] 設定略過開機失敗檢查失敗: {}\n"
+msgstr "  [保護設定] 起動失敗チェックの無視の設定に失敗しました: {}\n"
+
+msgid "  [建立副本] 正在自範本 {} 複製建立單次重啟臨時項...\n"
+msgstr "  [複製作成] テンプレート {} から単回再起動エントリを作成中...\n"
+
+msgid "建立臨時重啟引導項失敗"
+msgstr "一時的な再起動ブートエントリの作成に失敗しました"
+
+msgid "單次重啟配置"
+msgstr "1回限りの再起動構成"
+
+msgid "\n[執行] 正在設定單次重啟引導項...\n"
+msgstr "\n[実行] 単回再起動ブートエントリを設定中...\n"
+
+msgid "目標系統"
+msgstr "対象システム"
+
+msgid "偵測到多個 Windows，請選擇要操作的系統"
+msgstr "複数の Windows が検出されました。操作するシステムを選択してください"
+
+msgid "\n[WinRE 檢查] 診斷 Windows 修復環境狀態...\n"
+msgstr "\n[WinRE Check] Diagnosing Windows Recovery Environment status...\n"
+
+msgid "\n[核心操作] 執行真實二進位修補 (True In-Place Code Patch)...\n"
+msgstr "\n[Core Action] Executing true in-place binary code patch...\n"
+
+msgid "\n[核心操作] 正在排程還原原廠 user32.dll...\n"
+msgstr "\n[Core Action] Scheduling restore of original user32.dll...\n"
+
+msgid "\n[狀態變更] 使用者將目標系統切換為: {}\n"
+msgstr "\n[Status] User switched target system to: {}\n"
+
+msgid "\n[開機校驗] 重啟前檢查開機引導鏈...\n"
+msgstr "\n[Boot Check] Verifying boot chain before restart...\n"
+
+msgid "\n[電源策略] 執行原生熱重啟，系統正在重新啟動至 {}...\n"
+msgstr "\n[Power Policy] Executing native warm reboot to {}...\n"
+
+msgid "      -> MoveFileExW 失敗。\n"
+msgstr "      -> MoveFileExW failed.\n"
+
+msgid "      -> [成功] 排程就緒！重開機後將正式載入被改寫的機器碼。\n"
+msgstr "      -> [Success] Scheduled! Modified machine code will load after reboot.\n"
+
+msgid "      -> 已修改分支旗標: JZ -> JMP (強制繞過浮水印字串組裝)\n"
+msgstr "      -> Branch flag modified: JZ -> JMP (bypass watermark assembly)\n"
+
+msgid "      -> 已就地覆寫機器碼: 31 C0 C2 04 00 (XOR EAX, EAX; RET 4)\n"
+msgstr "      -> In-place opcode patched: 31 C0 C2 04 00 (XOR EAX, EAX; RET 4)\n"
+
+msgid "  [+] 已排程：原廠 user32.dll 將於重開機瞬間復原。\n"
+msgstr "  [+] Scheduled: Original user32.dll will be restored upon reboot.\n"
+
+msgid "  [-] 找不到備份檔，忽略還原。\n"
+msgstr "  [-] Backup file not found, skipping restore.\n"
+
+msgid "  [-] 註冊延遲還原失敗。\n"
+msgstr "  [-] Registering delayed restore failed.\n"
+
+msgid "  [-] 警告：未找到相符特徵碼，可能此 Win7 組建補丁版本不同。\n"
+msgstr "  [-] Warning: Signature mismatch, Win7 build/patch version may differ.\n"
+
+msgid "  [1] 解除 TrustedInstaller 系統鎖定...\n"
+msgstr "  [1] Unlocking TrustedInstaller system lock...\n"
+
+msgid "  [2] 建立安全還原備份: user32_bak.dll\n"
+msgstr "  [2] Creating safe restore backup: user32_bak.dll\n"
+
+msgid "  [3] 載入二進位檔案並掃描繪圖邏輯常式...\n"
+msgstr "  [3] Loading binary and scanning paint routines...\n"
+
+msgid "  [4] 導言特徵未命中，改為掃描測試模式條件跳躍 (Branch Patch)...\n"
+msgstr "  [4] Prologue not matched, scanning test mode conditional jump (Branch Patch)...\n"
+
+msgid "  [5] 匯出修補後的 user32_patched.dll...\n"
+msgstr "  [5] Exporting patched user32_patched.dll...\n"
+
+msgid "  [6] 掛載 PendingFileRenameOperations 延遲開機覆蓋...\n"
+msgstr "  [6] Setting PendingFileRenameOperations for reboot replace...\n"
+
+msgid "  [WinRE 檢查] [!] WinRE 處於停用狀態，進階選單可能無法進入修復環境 (可在系統內執行 reagentc /enable)\n"
+msgstr "  [WinRE Check] [!] WinRE is disabled; advanced menu may not enter recovery (run reagentc /enable in OS)\n"
+
+msgid "  [WinRE 檢查] [!] 找不到 ReAgent.xml，WinRE 可能未設定\n"
+msgstr "  [WinRE Check] [!] ReAgent.xml not found; WinRE may not be configured\n"
+
+msgid "  [WinRE 檢查] [!] 找不到 winre.wim (可能位於未指派碟符的復原分區，無法確認)\n"
+msgstr "  [WinRE Check] [!] winre.wim not found (may reside in unassigned recovery partition)\n"
+
+msgid "  [WinRE 檢查] ✓ WinRE 已啟用且 winre.wim 存在 (BCD: {})\n"
+msgstr "  [WinRE Check] [OK] WinRE enabled and winre.wim verified (BCD: {})\n"
+
+msgid "  [開機校驗] ✓ BCD Hive 結構正常\n"
+msgstr "  [Boot Check] [OK] BCD Hive structure intact\n"
+
+msgid "  [開機校驗] ✓ BCD 項目有效 (無 unknown 指向)\n"
+msgstr "  [Boot Check] [OK] BCD entries valid (no unknown pointers)\n"
+
+msgid "  [開機校驗] ✓ 關鍵開機檔案皆存在\n"
+msgstr "  [Boot Check] [OK] All critical boot files present\n"
+
+msgid "  [開機校驗] 無法直接存取開機分區，略過 Hive 結構檢查 ({})\n"
+msgstr "  [Boot Check] Cannot directly access boot partition, skipping Hive check ({})\n"
+
+msgid "[開機校驗] BCD 登錄檔結構損毀或無法載入 ({})，已阻斷重啟"
+msgstr "[Boot Check] BCD registry Hive damaged or cannot be loaded ({}), reboot aborted"
+
+msgid "[開機校驗] BCD 項目 {} 含有無效分區指向 \"{}\"，已阻斷重啟"
+msgstr "[Boot Check] BCD entry {} points to invalid partition \"{}\", reboot aborted"
+
+msgid "[開機校驗] BCD 項目 {} 指向的載入器不存在: {}，已阻斷重啟"
+msgstr "[Boot Check] Boot loader for BCD entry {} not found: {}, reboot aborted"
+
+msgid "[開機校驗] 找不到實體系統的開機分區 / BCD，已阻斷重啟"
+msgstr "[Boot Check] Cannot locate physical boot partition / BCD, reboot aborted"
+
+msgid "[開機校驗] 無法讀取 BCD 項目 {}: {}"
+msgstr "[Boot Check] Failed to read BCD entry {}: {}"
+
+msgid "[開機校驗] 缺少關鍵開機檔案: {}，已阻斷重啟"
+msgstr "[Boot Check] Missing critical boot files: {}, reboot aborted"
+
+msgid "內部鎖定失敗"
+msgstr "Internal lock acquisition failed"
+
+msgid "已成功設定 {}，系統正在重新啟動..."
+msgstr "Successfully configured {}, restarting system..."
+
+msgid "成功建立 PE 啟動項！因 {}，為避免黑屏系統即將關機。請於電腦斷電後按電源鍵開機即可亮屏進入 PE！"
+msgstr "PE entry created! Due to {}, shutting down to prevent black screen. Power on manually to boot PE!"
+
+msgid "找不到 ESP / 開機分區"
+msgstr "ESP / boot partition not found"
+
+msgid "找不到開機設定存放區 (BCD): {}"
+msgstr "Boot configuration data (BCD) not found: {}"
+
+msgid "無法判定系統所在的實體磁碟"
+msgstr "Unable to determine physical disk for system"
+
+msgid "無法存取開機分區 ({})"
+msgstr "Cannot access boot partition ({})"
+
+msgid "  [引導回滾] 正在清理臨時開機項 {}...\n"
+msgstr "  [Boot Rollback] Cleaning up temporary boot entry {}...\n"
+
+msgid "  [引導回滾] 成功清理臨時開機項！\n"
+msgstr "  [Boot Rollback] Successfully cleaned up temporary boot entry!\n"
+
+msgid "  [引導回滾] 警告：清理臨時開機項失敗: {}\n"
+msgstr "  [Boot Rollback] Warning: Failed to clean up temporary boot entry: {}\n"
+
+msgid "\n[電源策略] 準備執行原生熱重啟至 {}...\n"
+msgstr "\n[Power Policy] Preparing native warm reboot to {}...\n"
+
+msgid "[電源策略] 原生重啟信號發送成功，系統正在重新啟動...\n"
+msgstr "[Power Policy] Native reboot signal sent successfully, restarting...\n"
+
+msgid "[電源策略] 重啟信號發送失敗: {}\n"
+msgstr "[Power Policy] Failed to send reboot signal: {}\n"
+
+msgid "[API失敗] 自動重啟失敗: {}\n提示：請手動重新開機以套用設定。\n"
+msgstr "[API Error] Auto-reboot failed: {}\nTip: Please reboot manually to apply settings.\n"
+
+msgid "  [選單隱藏] 成功從開機選單隱藏臨時副本\n"
+msgstr "  [Menu Hide] Successfully removed temporary entry from display order\n"
+
+msgid "  [選單隱藏] 警告：隱藏失敗 ({}) (不影響開機)\n"
+msgstr "  [Menu Hide] Warning: Hide failed ({}) (non-critical)\n"
+
+msgid "  [進階選項] 成功啟用 advancedoptions！\n"
+msgstr "  [Advanced Options] Successfully enabled advancedoptions!\n"
+
+msgid "  [進階選項] 啟用 advancedoptions 失敗: {}\n"
+msgstr "  [Advanced Options] Failed to enable advancedoptions: {}\n"
+
+msgid "  [一次性引導] 成功設定單次啟動序列！\n"
+msgstr "  [One-Time Boot] Successfully configured bootsequence!\n"
+
+msgid "  [一次性引導] 設定單次啟動序列失敗: {}\n"
+msgstr "  [One-Time Boot] Failed to configure bootsequence: {}\n"
+
+msgid "  [開機自毀] 成功註冊自毀清理任務！\n"
+msgstr "  [Self-Destruct] Successfully registered RunOnce cleanup task!\n"
+
+msgid "  [開機自毀] 警告：註冊自毀清理任務失敗 ({}) (不影響本次開機)\n"
+msgstr "  [Self-Destruct] Warning: Failed to register cleanup task ({}) (non-critical)\n"
+
+msgid "      -> MoveFileExW 失敗 (錯誤碼 {})。\n"
+msgstr "      -> MoveFileExW failed (Error code {}).\n"
+
+msgid "缺少 winload 核心載入器"
+msgstr "Missing winload kernel loader"
+
+msgid "缺少 ntoskrnl 核心檔案"
+msgstr "Missing ntoskrnl kernel file"
+
+msgid "開機分區異常"
+msgstr "Boot partition anomaly"
+
+msgid "缺少韌體開機管理程式 (bootmgfw.efi/bootmgr)"
+msgstr "Missing firmware boot manager (bootmgfw.efi/bootmgr)"
+
+msgid "BCD 蜂巢結構損毀 ({})"
+msgstr "BCD Hive structure damaged ({})"
+
+msgid "BCD 解析失敗: {}"
+msgstr "BCD parsing failed: {}"
+
+msgid "開機鏈完整 (EFI/BCD 正常)"
+msgstr "Boot chain intact (EFI/BCD verified)"
+
+msgid "開機鏈完整 (單系統引導)"
+msgstr "Boot chain intact (single OS loader)"
+
+msgid "未在開機選單中註冊 (BCD 無對應項目)"
+msgstr "Unregistered in boot menu (no matching BCD entry)"
+
+msgid "未配置引導"
+msgstr "Unconfigured boot"
+
+msgid "\n[狀態變更] 使用者將目標系統切換為: {}: ({} · {})\n  [開機狀態] {}\n"
+msgstr "\n[Status] User switched target system to: {}: ({} · {})\n  [Boot Status] {}\n"
+
+msgid "  [範本解析] 處於 WinPE 環境，鎖定目標系統 {} ({}) 之專屬開機項 {}\n"
+msgstr "  [Template] WinPE mode: locked target system {} ({}) specific boot entry {}\n"
+
+msgid "未檢測"
+msgstr "Not Checked"
+
+msgid "WinRE 健全 (已啟用 · {} · {} MB)"
+msgstr "WinRE Healthy (Enabled · {} · {} MB)"
+
+msgid "WinRE 映像存在但處於停用狀態 (可執行 reagentc /enable)"
+msgstr "WinRE image exists but disabled (run reagentc /enable)"
+
+msgid "WinRE 已設定啟用，但找不到實體 winre.wim 映像檔"
+msgstr "WinRE is enabled, but physical winre.wim not found"
+
+msgid "未配置 WinRE 修復環境"
+msgstr "WinRE recovery environment not configured"
+
+msgid "  [WinRE 直通] 偵測到目標系統之 WinRE 修復環境健全 (GUID: {})，設定單次啟動序列直通 WinRE...\n"
+msgstr "  [WinRE Direct] WinRE healthy (GUID: {}), setting one-time bootsequence directly to WinRE...\n"
+
+msgid "  [WinRE 直通] 成功設定單次啟動直通 WinRE！重啟後將直接進入修復環境。\n"
+msgstr "  [WinRE Direct] Successfully configured direct WinRE boot! System will reboot directly into Recovery.\n"
+
+msgid "  [WinRE 直通] 警告：設定 bootsequence 失敗，啟動備援降級為標準啟動設定選單...\n"
+msgstr "  [WinRE Direct] Warning: Failed to set bootsequence, falling back to standard boot settings menu...\n"
+
+msgid "  [WinRE 狀態] 目標系統 WinRE 處於停用或未就緒狀態 ({})，將引導至 Windows 標準開機選單\n"
+msgstr "  [WinRE Status] Target system WinRE disabled or not ready ({}), booting to standard Windows menu\n"
+
+msgid "已成功設定重啟並直通進入 WinRE 修復環境"
+msgstr "Successfully configured reboot directly into WinRE recovery environment"
+
+msgid "  [引導維護] 已自動清除目標系統 safeboot 安全模式標籤與單次序列，重啟後將直接進入正常桌面 (解除安全模式死循環)\n"
+msgstr "  [Boot Maintenance] Safeboot tag and bootsequence cleared from target, rebooting normally to desktop (broken safe mode loop resolved)\n"
+
+msgid "\n[狀態變更] 使用者將目標系統切換為: {}: ({} · {})\n  [開機狀態] {}\n  [修復環境] {}\n"
+msgstr "\n[Status Change] Target switched to: {}: ({} · {})\n  [Boot Status] {}\n  [Recovery Env] {}\n"
+
+msgid "EFI 引導缺失"
+msgstr "EFI Boot Missing"
+
+msgid "[EFI 缺失 · 禁用]"
+msgstr "[EFI Missing · Disabled]"
+
+msgid "\n[操作拒絕] 目標系統 {}: EFI 引導缺失或無法開機，無法選定為目標！\n"
+msgstr "\n[Operation Refused] Target system {}: EFI boot is missing or unbootable, cannot select as target!\n"
+
+msgid "該系統未配置 EFI 開機引導或核心檔案缺失，已禁用不可選取"
+msgstr "System lacks EFI boot configuration or kernel files, disabled from selection"
+
+
+msgid "安全模式"
+msgstr "セーフモード"
+
+msgid "關閉 Hyper-V 虛擬化"
+msgstr "Hyper-V 仮想化を無効化"
+
+msgid "開啟 Hyper-V 虛擬化"
+msgstr "Hyper-V 仮想化を有効化"
+
+msgid "Hyper-V 虛擬化"
+msgstr "Hyper-V 仮想化"
+
+msgid "停用 Hypervisor 引擎以釋放效能與硬體直接存取"
+msgstr "Hypervisor を無効化して性能と直接アクセスを向上"
+
+msgid "啟用微軟 Type-1 虛擬化架構 (支援 WSL2 與模擬器)"
+msgstr "Type-1 仮想化を有効化 (WSL2・エミュレータ対応)"
+
+msgid "32 位元系統不支援 Hyper-V 虛擬化。"
+msgstr "32ビットシステムは Hyper-V に対応していません。"
+
+msgid "核心隔離 (記憶體完整性)"
+msgstr "コア分離 (メモリの整合性)"
+
+msgid "修復 0x7B 開機藍屏"
+msgstr "0x7B 起動ブルースクリーン修復"
+
+msgid "啟用網路連線"
+msgstr "ネットワークを有効化"
+
+msgid "含網路連線的安全模式，第二次重啟自動復原"
+msgstr "ネットワーク対応セーフモード、2回目の再起動で自動復元"
+
+msgid "選擇開機隨身碟："
+msgstr "起動用 USB ドライブを選択："
+
+msgid "請注意：即將重啟或變更開機狀態"
+msgstr "ご注意：再起動または起動設定が変更されます"
+
+msgid "請確保所有進行中的工作與檔案皆已妥善儲存，避免重啟造成未儲存資料遺失。"
+msgstr "データ損失を防ぐため、作業中のファイルを保存してください。"
+
+msgid "請確認您的所有工作與文件皆已儲存。確定要立即執行嗎？"
+msgstr "すべての作業とファイルが保存されていることを確認してください。実行しますか？"
+
+msgid "此操作將透過 BCD 關閉 Hypervisor 開機載入 (hypervisorlaunchtype off)。若勾選核心隔離，將一併關閉 VBS 與記憶體完整性。\n"
+"\n"
+"需要重新開機才會生效。確定要執行並重啟嗎？"
+msgstr "この操作により BCD 経由で Hypervisor 起動を無効化します (hypervisorlaunchtype off)。コア分離にチェックを入れると VBS とメモリ整合性も同時に無効化されます。\n"
+"\n"
+"変更を適用するには再起動が必要です。今すぐ再起動しますか？"
+
+msgid "此操作將透過 BCD 開啟 Hypervisor 開機載入 (hypervisorlaunchtype auto)。若勾選核心隔離，將一併開啟 VBS 與記憶體完整性。\n"
+"\n"
+"提示：需在 BIOS 開啟 CPU 虛擬化 (VT-x / SVM)。需要重新開機才會生效。確定要執行並重啟嗎？"
+msgstr "この操作により BCD 経由で Hypervisor 起動を有効化します (hypervisorlaunchtype auto)。コア分離にチェックを入れると VBS とメモリ整合性も同時に有効化されます。\n"
+"\n"
+"ヒント：BIOS で CPU 仮想化 (VT-x / SVM) を有効にする必要があります。今すぐ再起動しますか？"
+
+msgid "Hyper-V 虛擬化已關閉"
+msgstr "Hyper-V 仮想化が無効化されました"
+
+msgid "Hyper-V 虛擬化已啟用"
+msgstr "Hyper-V 仮想化が有効化されました"
+
+msgid "Hyper-V 虛擬化與核心隔離已啟用"
+msgstr "Hyper-V 仮想化とコア分離が有効化されました"
+
+msgid ""
+"\n"
+"[Hyper-V 設定] 正在{} Hyper-V 虛擬化與核心隔離...\n"
+""
+msgstr ""
+"\n"
+"[Hyper-V 設定] Hyper-V 仮想化とコア分離を{}中...\n"
+""
+
+msgid ""
+"\n"
+"[事前阻斷] 目標系統 {}: 無法開機（原因：{}）。\n"
+"為防止電腦黑屏或引導混亂，已禁止重啟操作！\n"
+""
+msgstr ""
+"\n"
+"[事前遮断] 対象システム {}: 起動不可 (理由: {})。\n"
+"黒画面やブート破損防止のため再起動を禁止しました！\n"
+""
+
+msgid ""
+"\n"
+"[執行] 正在{}...\n"
+""
+msgstr ""
+"\n"
+"[実行] {}中...\n"
+""
+
+msgid ""
+"\n"
+"[執行] 正在設定{}...\n"
+""
+msgstr ""
+"\n"
+"[実行] {} を設定中...\n"
+""
+
+msgid ""
+"\n"
+"[目標系統切換] 已切換目標系統為 {}: ({}, {})\n"
+""
+msgstr ""
+"\n"
+"[対象切り替え] 対象システムを {}: ({}, {}) に変更しました\n"
+""
+
+msgid ""
+"  [0x7B 修復] ✓ 已啟用當前系統儲存控制器開機驅動: {}\n"
+""
+msgstr ""
+"  [0x7B 修復] [OK] ストレージコントローラー起動ドライバを有効化: {}\n"
+""
+
+msgid ""
+"  [0x7B 修復] ✓ 已啟用離線系統 ({}:) 儲存控制器開機驅動: {}\n"
+""
+msgstr ""
+"  [0x7B 修復] [OK] オフラインシステム ({}:) のストレージコントローラードライバを有効化: {}\n"
+""
+
+msgid ""
+"  [0x7B 修復] 警告：未找到可修改的儲存驅動機碼\n"
+""
+msgstr ""
+"  [0x7B 修復] 警告: 変更可能なストレージドライバキーが見つかりません\n"
+""
+
+msgid ""
+"  [BCD 設定] ✓ 備援方案設定 {{default}} hypervisorlaunchtype 為 {} 成功\n"
+""
+msgstr ""
+"  [BCD 設定] [OK] 代替策 {{default}} の hypervisorlaunchtype を {} に設定成功\n"
+""
+
+msgid ""
+"  [BCD 設定] ✓ 成功設定 hypervisorlaunchtype 為 {}\n"
+""
+msgstr ""
+"  [BCD 設定] [OK] hypervisorlaunchtype を {} に設定しました\n"
+""
+
+msgid ""
+"  [BCD 設定] 執行 bcdedit /set {} hypervisorlaunchtype {}...\n"
+""
+msgstr ""
+"  [BCD 設定] bcdedit /set {} hypervisorlaunchtype {} を実行中...\n"
+""
+
+msgid ""
+"  [BIOS 警告] 注意：系統回報主機板 BIOS 未啟用 CPU 虛擬化 (VT-x / SVM)！\n"
+"  請確保於重啟後進入 BIOS 啟用 Virtualization，否則 Hyper-V 將無法載入。\n"
+""
+msgstr ""
+"  [BIOS 警告] 注意: BIOS で CPU 仮想化 (VT-x / SVM) が有効になっていません！\n"
+"  再起動後に BIOS で有効にしてください。\n"
+""
+
+msgid ""
+"  [WinRE 檢查] [!] {}\n"
+""
+msgstr ""
+"  [WinRE チェック] [!] {}\n"
+""
+
+msgid ""
+"  [WinRE 檢查] [OK] {} (BCD: {})\n"
+""
+msgstr ""
+"  [WinRE チェック] [OK] {} (BCD: {})\n"
+""
+
+msgid ""
+"  [建立副本] 正在自範本 {} 複製建立單次重啟防護項...\n"
+""
+msgstr ""
+"  [複製作成] テンプレート {} から単発再起動エントリを作成中...\n"
+""
+
+msgid ""
+"  [核心隔離] ✓ 已將當前系統核心隔離機碼設定為 {}\n"
+""
+msgstr ""
+"  [コア分離] [OK] コア分離レジストリを {} に設定しました\n"
+""
+
+msgid ""
+"  [核心隔離] ✓ 已將離線系統 ({}:) 核心隔離機碼設定為 {}\n"
+""
+msgstr ""
+"  [コア分離] [OK] オフラインシステム ({}:) のコア分離を {} に設定しました\n"
+""
+
+msgid ""
+"  [核心隔離] 正在{}核心隔離 (VBS / HVCI 記憶體完整性)...\n"
+""
+msgstr ""
+"  [コア分離] コア分離 (VBS / HVCI メモリ整合性) を{}中...\n"
+""
+
+msgid ""
+"  [模式配置] 成功設定 safeboot 參數！\n"
+""
+msgstr ""
+"  [モード構成] safeboot パラメータの設定に成功しました！\n"
+""
+
+msgid ""
+"  [模式配置] 設定 safeboot 參數失敗: {}\n"
+""
+msgstr ""
+"  [モード構成] safeboot パラメータの設定に失敗しました: {}\n"
+""
+
+msgid ""
+"  [開機校驗] ✓ 線上 BCD 已由系統載入保護\n"
+""
+msgstr ""
+"  [ブート検証] [OK] オンライン BCD はシステム保護下にあります\n"
+""
+
+msgid "BCD 設定 hypervisorlaunchtype 失敗: {}"
+msgstr "BCD の hypervisorlaunchtype 設定失敗: {}"
+
+msgid "PE 啟動項的裝置指向無效 (unknown)，已回滾並取消重啟，請改以碟符掛載後再試。"
+msgstr "PE 起動項目のデバイス指定が無効 (unknown) のためロールバックしました。ドライブ文字を割り当てて再試行してください。"
+
+msgid "PE 核心重啟指令失敗 (NTSTATUS: 0x{:08X}, Privilege: 0x{:08X})"
+msgstr "PE カーネル再起動コマンド失敗 (NTSTATUS: 0x{:08X}, Privilege: 0x{:08X})"
+
+msgid "PE 核心關機指令失敗 (NTSTATUS: 0x{:08X}, Privilege: 0x{:08X})"
+msgstr "PE カーネルシャットダウンコマンド失敗 (NTSTATUS: 0x{:08X}, Privilege: 0x{:08X})"
+
+msgid ""
+"[成功] 設定已完成！系統即將重新啟動使變更生效...\n"
+""
+msgstr ""
+"[成功] 設定が完了しました！変更を適用するため再起動します...\n"
+""
+
+msgid "不可開機"
+msgstr "起動不可"
+
+msgid "偵測到系統碟 ({}:) 位於 IDE/ATA 磁碟 ({})，但系統 IDE 驅動未啟用開機載入 (Start={})，已自動勾選「修復 0x7B 開機藍屏」"
+msgstr "システム ({}:) は IDE/ATA ({}) ですがドライバが無効です (Start={})。「0x7B ブルースクリーン修復」を自動選択しました"
+
+msgid "偵測到系統碟 ({}:) 位於 NVMe 磁碟 ({})，但系統 stornvme 驅動未啟用開機載入 (Start={})，已自動勾選「修復 0x7B 開機藍屏」"
+msgstr "システム ({}:) は NVMe ({}) ですが stornvme が無効です (Start={})。「0x7B ブルースクリーン修復」を自動選択しました"
+
+msgid "偵測到系統碟 ({}:) 位於 RAID/VMD 磁碟 ({})，但對應儲存驅動未啟用開機載入，已自動勾選「修復 0x7B 開機藍屏」"
+msgstr "システム ({}:) は RAID/VMD ({}) ですがドライバが無効です。「0x7B ブルースクリーン修復」を自動選択しました"
+
+msgid "偵測到系統碟 ({}:) 位於 SATA/AHCI 磁碟 ({})，但系統 AHCI 驅動未啟用開機載入 (Start={})，已自動勾選「修復 0x7B 開機藍屏」"
+msgstr "システム ({}:) は SATA/AHCI ({}) ですが AHCI ドライバが無効です (Start={})。「0x7B ブルースクリーン修復」を自動選択しました"
+
+msgid "寫入登錄檔失敗 (代碼 {})"
+msgstr "レジストリへの書き込み失敗 (コード {})"
+
+msgid "寫入離線登錄檔 RunOnce 失敗 (錯誤碼 {})"
+msgstr "オフラインレジストリ RunOnce 書き込み失敗 (エラーコード {})"
+
+msgid "已套用單次重啟防護參數並發送重啟信號，系統正在重啟..."
+msgstr "単発再起動保護パラメータを適用し信号を送信しました。再起動中..."
+
+msgid "已連接隨身碟，但未偵測到包含 PE 環境"
+msgstr "USB メモリを接続しましたが、PE 環境が検出されません"
+
+msgid "找不到目標系統的 SYSTEM 登錄檔: {}"
+msgstr "対象システムの SYSTEM レジストリが見つかりません: {}"
+
+msgid "未配置開機引導或檔案缺失"
+msgstr "ブート設定またはファイルが見つかりません"
+
+msgid "本地 PE 啟動項 ({}) 含有無效分區指向 (unknown)，開機會引發藍屏 (0xc000000e)！已自動阻斷重啟。請重新於系統內安裝本地 PE 或改用 USB 隨身碟啟動。"
+msgstr "ローカル PE 項目 ({}) のパーティション参照が無効 (unknown) のため BSOD (0xc000000e) が発生します！再起動をブロックしました。"
+
+msgid "無法執行 bcdedit: {}"
+msgstr "bcdedit を実行できません: {}"
+
+msgid "無法掛載目標系統的 SYSTEM 登錄檔 Hive"
+msgstr "対象システムの SYSTEM レジストリハイブをマウントできません"
+
+msgid "無法載入實體系統的 SOFTWARE 登錄檔 Hive"
+msgstr "実システムの SOFTWARE レジストリハイブをロードできません"
+
+msgid "目標系統 {}: 無法開機（{}），已中止重啟配置！"
+msgstr "対象システム {}: 起動不可 ({})、再起動設定を中止しました！"
+
+msgid ""
+"目標系統 {}: 無法開機（原因：{}）。\n"
+"\n"
+"為確保電腦安全，系統已阻斷重啟引導設定！請檢查該系統分區之 EFI 開機引導與核心檔案是否健全。"
+msgstr ""
+"対象システム {}: 起動不能 (理由: {})。\n"
+"\n"
+"安全のため再起動設定をブロックしました。EFI ブートファイル等を確認してください。"
+
+msgid "目標系統無法開機"
+msgstr "対象システムが起動できません"
+
+msgid "系統碟 ({}:) 介面為 IDE/ATA，儲存驅動狀態正常 (Start=0)"
+msgstr "システム ({}:) は IDE/ATA、ドライバ状態正常 (Start=0)"
+
+msgid "系統碟 ({}:) 介面為 NVMe，stornvme 開機驅動狀態正常 (Start=0)"
+msgstr "システム ({}:) は NVMe、stornvme ドライバ状態正常 (Start=0)"
+
+msgid "系統碟 ({}:) 介面為 RAID/VMD，儲存驅動狀態正常 (Start=0)"
+msgstr "システム ({}:) は RAID/VMD、ドライバ状態正常 (Start=0)"
+
+msgid "系統碟 ({}:) 介面為 SATA/AHCI，儲存驅動狀態正常 (Start=0)"
+msgstr "システム ({}:) は SATA/AHCI、ドライバ状態正常 (Start=0)"
+
+msgid "讀取 BCD 本地項目失敗: {}"
+msgstr "BCD ローカルエントリの読み取りに失敗: {}"
+
+msgid "Windows 修復環境 (WinRE)"
+msgstr "Windows 回復環境 (WinRE)"
+
+msgid "已發送 Win32 原生重啟信號，系統正在重啟..."
+msgstr "Win32 ネイティブ再起動信号を送信しました。再起動中..."
+
+msgid "開啟"
+msgstr "有効"
+
+msgid "關閉"
+msgstr "無効"
+
+msgid "確定"
+msgstr "確定"
+
+msgid "語言切換失敗"
+msgstr "言語の切り替えに失敗しました"
+
+msgid "無法切換至「{}」：目前 Windows 系統缺少顯示該語言所需的字體。"
+msgstr "「{}」に切り替えられません: Windows にこの言語を表示するために必要なフォントがありません。"
+
+msgid "無法切換至「{}」：找不到該語言的翻譯檔案或語言包已損毀。"
+msgstr "「{}」に切り替えられません: 翻訳ファイルが見つからないか破損しています。"
+
+msgid "無法切換至「{}」：語言載入失敗，已保留目前介面語言。"
+msgstr "「{}」に切り替えられません: 読み込みに失敗したため、現在の言語を維持します。"
+
+msgid "重新啟動"
+msgstr "再起動"
+
+msgid "乾淨開機 (Clean Boot)"
+msgstr "クリーンブート (Clean Boot)"
+
+msgid "停用第三方服務與啟動項排錯，自動備份可一鍵還原"
+msgstr "サードパーティ製サービスとスタートアップを無効化して切り分け。自動バックアップで1クリック復元"
+
+msgid "恢復正常開機"
+msgstr "通常起動に戻す"
+
+msgid "乾淨開機中 ({})"
+msgstr "クリーンブート中 ({})"
+
+msgid "停用第三方服務"
+msgstr "サードパーティ製サービスを無効化"
+
+msgid "停用啟動項"
+msgstr "スタートアップ項目を無効化"
+
+msgid "WinPE 環境不支援乾淨開機（無法保存備份）"
+msgstr "WinPE ではクリーンブートは使えません（バックアップを保存できません）"
+
+msgid "找不到可寫入的備份位置，乾淨開機已停用"
+msgstr "書き込み可能なバックアップ先がないため、クリーンブートは無効です"
+
+msgid "備份已損毀，無法還原原值。點擊安全歸檔損毀備份（不改動系統）"
+msgstr "バックアップが破損し元の値を復元できません。クリックで安全に退避（システムは変更しません）"
+
+msgid "已停用 {} 個服務、{} 個啟動項，部分項目被外部改動。點擊盡可能還原"
+msgstr "サービス {} 個・スタートアップ {} 個を無効化中。一部は外部で変更されました。クリックで可能な限り復元"
+
+msgid "已停用 {} 個服務、{} 個啟動項，重新開機後完全生效。點擊一鍵還原"
+msgstr "サービス {} 個・スタートアップ {} 個を無効化。再起動後に完全反映。クリックで復元"
+
+msgid "已停用 {} 個服務、{} 個啟動項。點擊一鍵還原"
+msgstr "サービス {} 個・スタートアップ {} 個を無効化中。クリックで復元"
+
+msgid "啟用乾淨開機"
+msgstr "クリーンブートを有効化"
+
+msgid "沒有偵測到可停用的第三方服務或啟動項，不會變更任何設定。"
+msgstr "無効化できるサードパーティ製サービスやスタートアップ項目は見つかりません。設定は変更されません。"
+
+msgid "本次預計停用 {} 個第三方服務與 {} 個啟動項（微軟與核心項目不受影響）。\n\n會先備份原始設定，重新開機後完全生效，可隨時一鍵還原。"
+msgstr "サードパーティ製サービス {} 個とスタートアップ {} 個を無効化します（Microsoft 製とコア項目は対象外）。\n\n先に元の設定をバックアップし、再起動後に完全反映。いつでも1クリックで復元できます。"
+
+msgid "將依備份把 {} 個服務與 {} 個啟動項還原為原始設定，重新開機後完全生效。"
+msgstr "バックアップに従い、サービス {} 個とスタートアップ {} 個を元の設定に戻します。再起動後に完全反映されます。"
+
+msgid "歸檔損毀備份"
+msgstr "破損バックアップを退避"
+
+msgid "備份檔已損毀，無法得知原始設定。將把損毀檔另存封存（不會改動系統），之後即可重新啟用乾淨開機。\n\n請自行檢查被停用（Start=4）的第三方服務。"
+msgstr "バックアップが破損しており元の設定は不明です。破損ファイルを退避します（システムは変更しません）。その後クリーンブートを再度有効にできます。\n\n無効（Start=4）のままのサードパーティ製サービスがないか各自で確認してください。"
+
+msgid "\n[執行] 正在啟用乾淨開機（先備份再停用）...\n"
+msgstr "\n[実行] クリーンブートを有効化中（バックアップ後に無効化）...\n"
+
+msgid "[提示] 沒有可停用的項目，未變更任何設定。\n"
+msgstr "[ヒント] 無効化できる項目がないため、設定は変更されていません。\n"
+
+msgid "[成功] 已停用 {} 個服務、{} 個啟動項。\n"
+msgstr "[成功] サービス {} 個・スタートアップ {} 個を無効化しました。\n"
+
+msgid "  [失敗] {} (錯誤碼 {})\n"
+msgstr "  [失敗] {} (エラーコード {})\n"
+
+msgid "  備份檔: {}\n"
+msgstr "  バックアップファイル: {}\n"
+
+msgid "乾淨開機已套用"
+msgstr "クリーンブートを適用しました"
+
+msgid "請重新開機，變更才會完全生效。需要時點「恢復正常開機」即可一鍵還原。"
+msgstr "変更を完全に反映するには再起動してください。元に戻すには「通常起動に戻す」をクリックします。"
+
+msgid "\n[執行] 正在恢復正常開機（依備份還原）...\n"
+msgstr "\n[実行] 通常起動に戻しています（バックアップから復元）...\n"
+
+msgid "[成功] 已還原 {} 個服務、{} 個啟動項。\n"
+msgstr "[成功] サービス {} 個・スタートアップ {} 個を復元しました。\n"
+
+msgid "已恢復正常開機"
+msgstr "通常起動に戻しました"
+
+msgid "請重新開機，變更才會完全生效。"
+msgstr "変更を完全に反映するには再起動してください。"
+
+msgid "[警告] 部分項目還原失敗，已保留備份，可再試一次。\n"
+msgstr "[警告] 一部の項目を復元できませんでした。バックアップは保持されています。再試行できます。\n"
+
+msgid "[提示] {}\n"
+msgstr "[ヒント] {}\n"
+
+msgid "已歸檔損毀備份"
+msgstr "破損バックアップを退避しました"
+
+msgid "損毀的備份已另存封存，現在可以重新啟用乾淨開機。請自行檢查被停用（Start=4）的第三方服務。"
+msgstr "破損したバックアップを退避しました。クリーンブートを再度有効にできます。無効（Start=4）のままのサードパーティ製サービスがないか確認してください。"
+
