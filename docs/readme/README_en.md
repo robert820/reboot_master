@@ -6,7 +6,7 @@
 
 <h1>Reboot Master</h1>
 
-<p>Windows boot repair, BCD backup/restore, and boot menu management utility</p>
+<p>Windows power and boot utility: restart into BIOS/UEFI, one-time Safe Mode and Clean Boot</p>
 
 <p>
   <a href="../../README.md">繁體中文</a> ·
@@ -31,7 +31,7 @@
 - **One-time Safe Mode boot**: Built-in BCD auto-recovery; choose Minimal or Safe Mode with Networking, and the next boot returns to normal mode automatically.
 - **Clean Boot**: Disables only non-Microsoft third-party services and startup items; original settings are backed up first without overwriting an existing backup and can be restored in one click. Automatically disabled in WinPE.
 - **Dual power card with native power API**: Restart expands into advanced options while Safe Shutdown is one click; native Windows power-control APIs are preferred.
-- **Portable and offline**: A single 6.63 MB file with no resident service; it only contacts GitHub when checking for updates and collects no personal data.
+- **Portable and offline**: A single 8.96 MB file with no resident service; it only contacts GitHub when checking for updates and collects no personal data.
 
 ## Download & Verification
 
@@ -39,25 +39,27 @@ Visit [GitHub Releases](https://github.com/robert820/reboot_master/releases/late
 
 | File | Size | VirusTotal |
 | --- | --- | --- |
-| `RebootMaster.exe` | `6.63 MB` | [VirusTotal](https://www.virustotal.com/gui/file/c6601ba4296a277e31044925b3e08ae2b3b87ff690d4dbbaa0fe4b069443cf5d) |
+| `RebootMaster-v1.0.1.exe` | `8.96 MB` | [VirusTotal](https://www.virustotal.com/gui/file/05a8ef9367faa8df9b3cdafbbe6e14fbf0696023c47b9b3f46aa7b1c1992201f) |
 
 <details><summary><strong>SHA-256 Hash and Verification Command</strong></summary>
 
-`c6601ba4296a277e31044925b3e08ae2b3b87ff690d4dbbaa0fe4b069443cf5d`
+`05a8ef9367faa8df9b3cdafbbe6e14fbf0696023c47b9b3f46aa7b1c1992201f`
 
 ```powershell
-certutil -hashfile RebootMaster.exe SHA256
+certutil -hashfile RebootMaster-v1.0.1.exe SHA256
 ```
 
 </details>
 
 ## System Requirements
 
-| OS | Support | Notes |
-| --- | --- | --- |
-| Windows 11 / 10 (64-bit / 32-bit) | Full Support | Administrator privileges required |
-| Windows 7 SP1 | Full Support | Portable single executable |
-| Windows PE | Full Support | Supports offline system repair |
+| OS (64-bit) | What was tested |
+| --- | --- |
+| Windows 10 | Safe Mode round trip, launch and Clean Boot |
+| Windows 11 / 8.1 / 8 | Launch and Clean Boot enable, reboot, restore; Safe Mode not tested |
+| Windows PE | Offline 0x7B repair (tested on the 2026-11 build) |
+
+Administrator privileges required. The executable is a single 32-bit program; 32-bit Windows and Windows 7 are not yet fully tested.
 
 ## Support & Official Page
 

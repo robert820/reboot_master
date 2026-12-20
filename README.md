@@ -1,12 +1,12 @@
 <div align="center">
 
 <a href="https://blog.dei3c.com/" target="_blank" rel="noopener noreferrer">
-  <img src="https://github.com/user-attachments/assets/2830eb70-512c-4ddb-87ec-5213a6e465b1" alt="得翼科技 | 開機大師 (Reboot Master)" width="300" />
+  <img src="https://github.com/user-attachments/assets/2830eb70-512c-4ddb-87ec-5213a6e465b1" alt="得翼科技 | 重啟大師 (Reboot Master)" width="300" />
 </a>
 
-<h1>開機大師 (Reboot Master)</h1>
+<h1>重啟大師 (Reboot Master)</h1>
 
-<p>Windows 開機引導修復、BCD 備份還原與開機選單管理工具</p>
+<p>Windows 電源與開機管理工具：重啟進 BIOS／UEFI、一次性安全模式與乾淨開機</p>
 
 <p>
   <strong>繁體中文</strong> ·
@@ -31,7 +31,7 @@
 - **一次性安全模式引導**：內建 BCD 自動復原機制，可選「最小化安全模式」或「含網路功能的安全模式」，修復後下次開機自動恢復正常模式。
 - **乾淨開機（Clean Boot）**：只停用非 Microsoft 的第三方服務與啟動項；啟用前自動備份原始設定且不覆蓋既有備份，可一鍵恢復，WinPE 環境自動停用此功能。
 - **雙動電源卡與原生電源 API**：「重新啟動」可展開進階選項，「安全關機」一鍵直達；優先呼叫 Windows 原生電源控制 API。
-- **綠色離線**：單一檔案 6.63 MB、不安裝常駐服務；僅在檢查更新時連線 GitHub，不收集個人資料。
+- **綠色離線**：單一檔案 8.96 MB、不安裝常駐服務；僅在檢查更新時連線 GitHub，不收集個人資料。
 
 ## 下載與驗證
 
@@ -39,14 +39,14 @@
 
 | 檔案 | 大小 | VirusTotal |
 | --- | --- | --- |
-| `RebootMaster.exe` | `6.63 MB` | [VirusTotal](https://www.virustotal.com/gui/file/c6601ba4296a277e31044925b3e08ae2b3b87ff690d4dbbaa0fe4b069443cf5d) |
+| `RebootMaster-v1.0.1.exe` | `8.96 MB` | [VirusTotal](https://www.virustotal.com/gui/file/05a8ef9367faa8df9b3cdafbbe6e14fbf0696023c47b9b3f46aa7b1c1992201f) |
 
 <details><summary><strong>SHA-256 雜湊值與驗證指令</strong></summary>
 
-`c6601ba4296a277e31044925b3e08ae2b3b87ff690d4dbbaa0fe4b069443cf5d`
+`05a8ef9367faa8df9b3cdafbbe6e14fbf0696023c47b9b3f46aa7b1c1992201f`
 
 ```powershell
-certutil -hashfile RebootMaster.exe SHA256
+certutil -hashfile RebootMaster-v1.0.1.exe SHA256
 ```
 
 </details>
@@ -55,11 +55,13 @@ certutil -hashfile RebootMaster.exe SHA256
 
 ## 系統需求
 
-| 作業系統 | 支援狀態 | 說明 |
-| --- | --- | --- |
-| Windows 11 / 10 (64-bit / 32-bit) | 完整支援 | 需系統管理員權限 |
-| Windows 7 SP1 | 完整支援 | 免安裝單一執行檔 |
-| Windows PE | 完整支援 | 支援離線系統修復 |
+| 作業系統（64 位元） | 實測範圍 |
+| --- | --- |
+| Windows 10 | 安全模式往返、啟動與乾淨開機 |
+| Windows 11 / 8.1 / 8 | 啟動、乾淨開機啟用→重開→還原；安全模式未實測 |
+| Windows PE | 離線 0x7B 修復（2026-11 版本實測） |
+
+需系統管理員權限。執行檔為單一 32 位元程式；32 位元 Windows 與 Windows 7 尚未完成實測。
 
 ## 常見問題
 

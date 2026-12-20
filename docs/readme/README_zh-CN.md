@@ -1,12 +1,12 @@
 <div align="center">
 
 <a href="https://blog.dei3c.com/" target="_blank" rel="noopener noreferrer">
-  <img src="https://github.com/user-attachments/assets/2830eb70-512c-4ddb-87ec-5213a6e465b1" alt="得翼科技 | 开机大师 (Reboot Master)" width="300" />
+  <img src="https://github.com/user-attachments/assets/2830eb70-512c-4ddb-87ec-5213a6e465b1" alt="得翼科技 | 重启大师 (Reboot Master)" width="300" />
 </a>
 
-<h1>开机大师 (Reboot Master)</h1>
+<h1>重启大师 (Reboot Master)</h1>
 
-<p>Windows 开机引导修复、BCD 备份还原与开机选单管理工具</p>
+<p>Windows 电源与开机管理工具：重启进 BIOS／UEFI、一次性安全模式与干净开机</p>
 
 <p>
   <a href="../../README.md">繁體中文</a> ·
@@ -31,7 +31,7 @@
 - **一次性安全模式引导**：内置 BCD 自动复原机制，可选「最小化安全模式」或「含网络功能的安全模式」，修复后下次开机自动恢复正常模式。
 - **干净开机（Clean Boot）**：只停用非 Microsoft 的第三方服务与启动项；激活前自动备份原始设置且不覆盖既有备份，可一键恢复，WinPE 环境自动停用此功能。
 - **双动电源卡与原生电源 API**：「重新启动」可展开高端选项，「安全关机」一键直达；优先调用 Windows 原生电源控制 API。
-- **绿色脱机**：单一文件 6.63 MB、不安装常驻服务；仅在检查更新时连接 GitHub，不收集个人数据。
+- **绿色脱机**：单一文件 8.96 MB、不安装常驻服务；仅在检查更新时连接 GitHub，不收集个人数据。
 
 ## 下载与验证
 
@@ -39,25 +39,27 @@
 
 | 文件 | 大小 | VirusTotal |
 | --- | --- | --- |
-| `RebootMaster.exe` | `6.63 MB` | [VirusTotal](https://www.virustotal.com/gui/file/c6601ba4296a277e31044925b3e08ae2b3b87ff690d4dbbaa0fe4b069443cf5d) |
+| `RebootMaster-v1.0.1.exe` | `8.96 MB` | [VirusTotal](https://www.virustotal.com/gui/file/05a8ef9367faa8df9b3cdafbbe6e14fbf0696023c47b9b3f46aa7b1c1992201f) |
 
 <details><summary><strong>SHA-256 哈希值与验证指令</strong></summary>
 
-`c6601ba4296a277e31044925b3e08ae2b3b87ff690d4dbbaa0fe4b069443cf5d`
+`05a8ef9367faa8df9b3cdafbbe6e14fbf0696023c47b9b3f46aa7b1c1992201f`
 
 ```powershell
-certutil -hashfile RebootMaster.exe SHA256
+certutil -hashfile RebootMaster-v1.0.1.exe SHA256
 ```
 
 </details>
 
 ## 系统需求
 
-| 操作系统 | 支持状态 | 说明 |
-| --- | --- | --- |
-| Windows 11 / 10 (64-bit / 32-bit) | 完整支持 | 需管理员权限 |
-| Windows 7 SP1 | 完整支持 | 免安装单一执行档 |
-| Windows PE | 完整支持 | 支持离线系统修复 |
+| 操作系统（64 位） | 实测范围 |
+| --- | --- |
+| Windows 10 | 安全模式往返、启动与干净开机 |
+| Windows 11 / 8.1 / 8 | 启动、干净开机启用→重启→还原；安全模式未实测 |
+| Windows PE | 离线 0x7B 修复（2026-11 版本实测） |
+
+需管理员权限。执行档为单一 32 位程序；32 位 Windows 与 Windows 7 尚未完成实测。
 
 ## 支持与官方专页
 
