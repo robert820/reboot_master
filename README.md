@@ -39,14 +39,14 @@
 
 | 檔案 | 大小 | VirusTotal |
 | --- | --- | --- |
-| `RebootMaster-v1.0.1.exe` | `8.96 MB` | [VirusTotal](https://www.virustotal.com/gui/file/05a8ef9367faa8df9b3cdafbbe6e14fbf0696023c47b9b3f46aa7b1c1992201f) |
+| `RebootMaster-v1.0.2.exe` | `8.96 MB` | [VirusTotal](https://www.virustotal.com/gui/file/bdea8e614d0916113d01f59ec0a51b361776573d7549e8f4804336a9a548e30d) |
 
 <details><summary><strong>SHA-256 雜湊值與驗證指令</strong></summary>
 
-`05a8ef9367faa8df9b3cdafbbe6e14fbf0696023c47b9b3f46aa7b1c1992201f`
+`bdea8e614d0916113d01f59ec0a51b361776573d7549e8f4804336a9a548e30d`
 
 ```powershell
-certutil -hashfile RebootMaster-v1.0.1.exe SHA256
+certutil -hashfile RebootMaster-v1.0.2.exe SHA256
 ```
 
 </details>
@@ -61,7 +61,7 @@ certutil -hashfile RebootMaster-v1.0.1.exe SHA256
 | Windows 11 / 8.1 / 8 | 啟動、乾淨開機啟用→重開→還原；安全模式未實測 |
 | Windows PE | 離線 0x7B 修復（2026-11 版本實測） |
 
-需系統管理員權限。執行檔為單一 32 位元程式；32 位元 Windows 與 Windows 7 尚未完成實測。
+需系統管理員權限。執行檔為單一 32 位元程式；Windows 7 SP1 x86 已修正關閉異常並通過啟動／關閉驗證；32 位元 Windows 完整開機流程仍持續測試中。
 
 ## 常見問題
 

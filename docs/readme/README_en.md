@@ -39,14 +39,14 @@ Visit [GitHub Releases](https://github.com/robert820/reboot_master/releases/late
 
 | File | Size | VirusTotal |
 | --- | --- | --- |
-| `RebootMaster-v1.0.1.exe` | `8.96 MB` | [VirusTotal](https://www.virustotal.com/gui/file/05a8ef9367faa8df9b3cdafbbe6e14fbf0696023c47b9b3f46aa7b1c1992201f) |
+| `RebootMaster-v1.0.2.exe` | `8.96 MB` | [VirusTotal](https://www.virustotal.com/gui/file/bdea8e614d0916113d01f59ec0a51b361776573d7549e8f4804336a9a548e30d) |
 
 <details><summary><strong>SHA-256 Hash and Verification Command</strong></summary>
 
-`05a8ef9367faa8df9b3cdafbbe6e14fbf0696023c47b9b3f46aa7b1c1992201f`
+`bdea8e614d0916113d01f59ec0a51b361776573d7549e8f4804336a9a548e30d`
 
 ```powershell
-certutil -hashfile RebootMaster-v1.0.1.exe SHA256
+certutil -hashfile RebootMaster-v1.0.2.exe SHA256
 ```
 
 </details>
