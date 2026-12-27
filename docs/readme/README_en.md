@@ -53,13 +53,15 @@ certutil -hashfile RebootMaster-v1.0.2.exe SHA256
 
 ## System Requirements
 
-| OS (64-bit) | What was tested |
+| OS | What was tested |
 | --- | --- |
-| Windows 10 | Safe Mode round trip, launch and Clean Boot |
-| Windows 11 / 8.1 / 8 | Launch and Clean Boot enable, reboot, restore; Safe Mode not tested |
+| Windows 11 (64-bit) | Safe Mode round trip (v1.0.2), launch, and Clean Boot (enable, reboot, restore) |
+| Windows 10 (64-bit) | Safe Mode round trip, PE boot, launch, and Clean Boot |
+| Windows 8.1 / 8 (64-bit) | Safe Mode round trip (v1.0.2), launch, and Clean Boot (enable, reboot, restore) |
+| Windows 7 SP1 (32-bit) | Launch and clean close (v1.0.2 fixed exit crash, exit code 0); full boot flows still ongoing |
 | Windows PE | Offline 0x7B repair (tested on the 2026-11 build) |
 
-Administrator privileges required. The executable is a single 32-bit program; 32-bit Windows and Windows 7 are not yet fully tested.
+Administrator privileges required. Portable single 32-bit executable; full boot flows on 32-bit Windows are still ongoing.
 
 ## Support & Official Page
 
