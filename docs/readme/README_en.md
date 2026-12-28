@@ -56,12 +56,12 @@ certutil -hashfile RebootMaster-v1.0.2.exe SHA256
 | OS | What was tested |
 | --- | --- |
 | Windows 11 (64-bit) | Safe Mode round trip (v1.0.2), launch, and Clean Boot (enable, reboot, restore) |
-| Windows 10 (64-bit) | Safe Mode round trip, PE boot, launch, and Clean Boot |
-| Windows 8.1 / 8 (64-bit) | Safe Mode round trip (v1.0.2), launch, and Clean Boot (enable, reboot, restore) |
-| Windows 7 SP1 (32-bit) | Launch and clean close (v1.0.2 fixed exit crash, exit code 0); full boot flows still ongoing |
+| Windows 10 (64-bit & 32-bit) | Safe Mode round trip (32-bit on v1.0.2), PE boot, launch, and Clean Boot |
+| Windows 8.1 / 8 (64-bit & 32-bit) | Safe Mode round trip (v1.0.2), launch, and Clean Boot (64-bit verified) |
+| Windows 7 SP1 (64-bit & 32-bit) | Launch and clean close (v1.0.2, exit code 0); 32-bit entered Safe Mode and returned to Normal boot (post-login RunOnce cleanup timing not re-polled); 64-bit test snapshot hits Startup Repair on reboot, so reboot round trip is not claimed |
 | Windows PE | Offline 0x7B repair (tested on the 2026-11 build) |
 
-Administrator privileges required. Portable single 32-bit executable; full boot flows on 32-bit Windows are still ongoing.
+Administrator privileges required. Portable single 32-bit executable.
 
 ## Support & Official Page
 
